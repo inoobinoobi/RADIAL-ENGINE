@@ -1,0 +1,170 @@
+OpenRadial-7 — Development Journal
+
+Date: 16 December 2026
+Time spent: 3 hours
+Software: Autodesk AutoCAD
+Project: OpenRadial-7
+
+Overview
+
+Today I continued working on my 7-cylinder radial engine. The project has come quite far from the initial crankshaft and connecting rod assembly. Instead of just making something that looks like an engine from the outside, I've been trying to model the individual internal components and understand how everything connects mechanically.
+
+The main focus of the recent development has been the cylinder assemblies and valve train. There are a lot more individual components involved than I initially expected, and getting them to fit together properly takes quite a bit of time.
+
+Cylinder Head and Valve Assembly
+
+I've been developing the cylinder head with separate openings for the intake and exhaust valves. The idea is to have two valves per cylinder, which means the complete engine will eventually have 14 valves.
+
+The valves are modelled as separate components rather than being permanently attached to the cylinder head. This makes it easier to work on their positioning and potentially demonstrate their movement later.
+
+I also worked on the valve springs using the HELIX command in AutoCAD. Creating the springs was interesting because most of the previous components were made using basic solids and Boolean operations.
+
+The spring retainers were designed as small circular components with holes through the centre for the valve stems.
+
+Rocker Arm Mechanism
+
+Another part of the development was the rocker arm assembly. The rocker arms are supposed to transfer movement from the pushrods to the valves.
+
+The assembly consists of:
+
+Rocker arm bodies
+
+Pivot holes
+
+Mounting supports
+
+Pivot pins
+
+Valve contact surfaces
+
+I kept these components separate so that they can be adjusted independently instead of combining everything into a single solid.
+
+After creating the first rocker mechanism, I duplicated it for the second valve. Having the first assembly properly positioned makes it much easier to create the remaining components without having to model everything from scratch.
+
+Pushrod Development
+
+The pushrods are another important part of the valve train. They will eventually connect the rocker arms to the cam mechanism near the centre of the engine.
+
+One of the main things to consider was their positioning relative to the cylinder and its cooling fins. Since the cylinders have a fairly large outer diameter, the pushrods need to run outside them without intersecting any existing geometry.
+
+The current design uses two pushrods per cylinder, one for each valve. Once the complete valve train is replicated across all seven cylinders, there will be 14 pushrods in total.
+
+Interference Checking and Corrections
+
+A decent amount of time has gone into checking whether components intersect each other.
+
+I've been using AutoCAD's INTERFERE command throughout the project instead of waiting until the entire engine is finished. This makes it easier to identify problems while there are still relatively few components to deal with.
+
+Earlier in the project, I had issues with the wrist pins intersecting the cylinder walls because their Z-coordinate was slightly offset. Moving the pins by 2 mm resolved that particular interference.
+
+I've also had to deal with incorrect component positioning, especially when copying and rotating parts around the engine. Sometimes a component would look correct from one viewing angle but would actually be misplaced in 3D.
+
+These issues have made me more careful about checking coordinates and inspecting the model from multiple directions.
+
+The interference checks are useful for verifying the current static assembly, although they don't guarantee that the engine will operate without collisions when the components are moving.
+
+Layer Management
+
+As the engine has become more complicated, managing layers has become increasingly important.
+
+I've been separating components into different layers, including:
+
+Crankshaft
+
+Master connecting rod
+
+Articulating rods
+
+Pistons
+
+Piston rings
+
+Wrist pins
+
+Cylinders
+
+Cooling fins
+
+Cylinder heads
+
+Valves
+
+Valve springs
+
+Spring retainers
+
+Rocker arms
+
+Rocker supports
+
+Rocker pins
+
+Pushrods
+
+This allows me to hide unnecessary components while working on a specific mechanism. It also makes selecting objects for Boolean operations and interference checks much easier.
+
+I did run into a few problems with objects being created on the wrong layer, which caused some confusion when hiding parts of the assembly.
+
+Current Engine Progress
+
+The engine currently has its main radial layout established, including the crankshaft, master rod, six articulating rods, seven pistons and seven finned cylinders.
+
+The first cylinder is being used as the main reference for developing the valve train before extending the mechanism to the remaining cylinders.
+
+I'm also working with a cutaway version of the engine so that the internal components can be seen more clearly. This should make the final model more interesting to inspect rather than having most of the mechanical details hidden inside the cylinders.
+
+Things I Learned
+
+Using the UCS to create solids along different axes.
+
+Creating helical geometry for mechanical springs.
+
+Using Boolean subtraction to create accurate holes and internal cavities.
+
+Positioning components using absolute coordinates.
+
+Using interference checks to identify overlapping geometry.
+
+Managing larger mechanical assemblies using layers.
+
+Understanding how a radial engine's valve train is connected.
+
+Designing components separately so they can be modified later.
+
+I'm getting more comfortable with AutoCAD's 3D modelling tools compared to when I started this project. Some operations that originally took me quite a while are becoming easier now.
+
+Future Plans
+
+There is still quite a bit of work left before the engine is complete.
+
+Complete the tappet and guide assemblies.
+
+Develop the cam ring mechanism.
+
+Design the cam housing.
+
+Complete all seven cylinder head assemblies.
+
+Replicate the valve train across the engine.
+
+Design the central crankcase.
+
+Add mounting and fastening details.
+
+Model the propeller and output shaft assembly.
+
+Improve the appearance of the individual components.
+
+Perform further clearance checks.
+
+Explore ways to demonstrate the movement of the engine.
+
+Final Thoughts
+
+This project has turned out to be much more complicated than I originally expected. Even relatively small components require several modelling operations, coordinate adjustments and checks before they fit properly.
+
+There have been quite a few mistakes along the way, especially with positioning and rotating objects, but fixing those mistakes has helped me understand both AutoCAD and mechanical assemblies better.
+
+I'm happy with how the overall engine is taking shape. There is still a lot left to do, but it's starting to look more like a detailed mechanical assembly rather than just a collection of basic 3D shapes.
+
+Session duration: 3 hours
