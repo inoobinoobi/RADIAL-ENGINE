@@ -27,13 +27,14 @@ The engine uses seven cylinders arranged around a central crankshaft, with one m
 
 ### Crankshaft and master rod — interference testing
 
-![Early interference test in AutoCAD](images/interference-check.webp)
+<img width="1919" height="1079" alt="interference-check" src="https://github.com/user-attachments/assets/5c54833f-e9a5-444c-a539-d945c61f7da4" />
+
 
 This screenshot shows an early interference test while developing the crankshaft and master rod. The red regions indicate overlapping geometry detected during development, not a final clearance result.
 
 ### Cylinder head development
 
-![Cylinder head during modelling](images/cylinder-head.png)
+<img width="366" height="500" alt="cylinder-head" src="https://github.com/user-attachments/assets/3dd98230-950c-454a-a09a-a94fee847032" />
 
 An early stage of the cylinder head, showing the circular geometry and one of the valve openings.
 
