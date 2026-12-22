@@ -3,6 +3,8 @@
 A detailed 3D CAD model of a seven-cylinder radial engine, built in Autodesk AutoCAD as a mechanical design and learning project for Hack Club.
 
 **Status: Work in progress**
+<img width="657" height="566" alt="WhatsApp Image 2026-12-16 at 12 10 23 AM" src="https://github.com/user-attachments/assets/4fcffe43-7be3-448d-9ba0-5e5f193d5163" />
+
 
 ## About the project
 
